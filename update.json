@@ -13,9 +13,9 @@
     }
   },
   "launcher": {
-    "version": "1.4",
+    "version": "1.5",
     "url": "https://github.com/eliecer9292/DS4Eli-Updates/releases/download/v1.0.8/DS4Eli.Launcher.exe",
-    "sha256": "14d2ef107f1c7d0c6840cf23ce2cfa1e5eb2d70193f9a613f1c8a8993c728141"
+    "sha256": "4e9d9a3dc02c1404fbbc05ca155fbc25002f0e44ae8157821ecac3653d25a47a"
   },
   "history": []
 }
